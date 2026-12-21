@@ -26,21 +26,16 @@ licensed under CC BY 4.0
 
 ## Licensing of contributions
 
-The repository is licensed under the [AGPL-3.0](LICENSE), except the `ee/`
-directory, which has its own [license](ee/LICENSE), and the `content/`,
-`examples/authoring/`, `apps/web/public/sounds/footsteps/` and
+The repository is licensed under the [MIT license](LICENSE), except the
+`content/`, `examples/authoring/`, `apps/web/public/sounds/footsteps/` and
 `apps/web/public/sounds/system/` directories, which are licensed under CC BY 4.0
 ([content](content/LICENSE), [examples](examples/authoring/LICENSE),
 [footsteps](apps/web/public/sounds/footsteps/LICENSE),
 [system sounds](apps/web/public/sounds/system/LICENSE)).
 
 By opening a pull request you confirm that you wrote the code (or have the right
-to submit it) and you grant the project owner a perpetual, worldwide,
-non-exclusive, royalty-free, irrevocable license to use, modify, sublicense and
-relicense your contribution, including under commercial terms. You keep the
-copyright to your work. This is what allows the project to offer the AGPL
-version and a commercial license side by side. If you do not agree, please do
-not submit a pull request.
+to submit it) and that you license it under the MIT license. You keep the
+copyright to your work. If you do not agree, please do not submit a pull request.
 
 ## Code
 

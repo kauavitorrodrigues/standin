@@ -1,7 +1,7 @@
 {
     "name": "standin",
     "private": true,
-    "license": "AGPL-3.0-only",
+    "license": "MIT",
     "scripts": {
         "build": "turbo run build",
         "dev": "turbo run dev",
