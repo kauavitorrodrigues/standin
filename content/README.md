@@ -8,7 +8,7 @@ Everything in this directory is licensed under [CC BY 4.0](LICENSE). You may use
 
 > Standin content by kauavitorrodrigues, licensed under CC BY 4.0.
 
-The code of the repository is under the [AGPL-3.0](../LICENSE) and the `ee/` directory has its [own license](../ee/LICENSE). Neither changes the license of this folder, and this folder does not change theirs.
+The code of the repository is under the [MIT license](../LICENSE). It does not change the license of this folder, and this folder does not change its.
 
 ## What goes here
 

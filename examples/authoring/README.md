@@ -47,4 +47,4 @@ Everything in this folder (the images, `library.json`, the spec and this file) i
 
 > Standin examples by kauavitorrodrigues, licensed under CC BY 4.0.
 
-The code of the repository is under the [AGPL-3.0](../../LICENSE) and the `ee/` directory has its [own license](../../ee/LICENSE). Neither changes the license of this folder.
+The code of the repository is under the [MIT license](../../LICENSE). It does not change the license of this folder.

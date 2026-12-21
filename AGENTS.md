@@ -17,7 +17,6 @@ Standin is a 2D virtual office with a built-in map editor. This file is for agen
 | `skills`                | Agent skills: `deploy`, `author-content`, `author-map`. See [skills/README.md](skills/README.md) |
 | `deploy`, `compose.yml` | Server scripts and the compose stack. See [docs/deployment.md](docs/deployment.md)               |
 | `content`               | First-party media pack (CC BY 4.0). Maintainers only, do not touch                               |
-| `ee`                    | Enterprise directory with its own license. Leave it alone unless asked                           |
 | `examples/authoring`    | A small content folder that `content validate` accepts (CC BY 4.0). See its README               |
 
 ## Commands
